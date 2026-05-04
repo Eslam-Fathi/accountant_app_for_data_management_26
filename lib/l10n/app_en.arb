@@ -1,0 +1,28 @@
+{
+  "appTitle": "AccountPro",
+  "@appTitle": {
+    "description": "The title of the application"
+  },
+  "dashboard": "Dashboard",
+  "clients": "Clients",
+  "invoices": "Invoices",
+  "expenses": "Expenses",
+  "settings": "Settings",
+  "addClient": "Add Client",
+  "addInvoice": "Add Invoice",
+  "addExpense": "Add Expense",
+  "search": "Search",
+  "totalBalance": "Total Balance",
+  "revenue": "Revenue",
+  "taxDue": "Tax Due",
+  "recentTransactions": "Recent Transactions",
+  "noData": "No data available",
+  "save": "Save",
+  "cancel": "Cancel",
+  "edit": "Edit",
+  "delete": "Delete",
+  "confirmDelete": "Are you sure you want to delete this?",
+  "language": "Language",
+  "english": "English",
+  "arabic": "Arabic"
+}
